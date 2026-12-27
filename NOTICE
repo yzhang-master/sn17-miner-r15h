@@ -1,0 +1,40 @@
+Third-party notices
+
+The code in miner404/ is derived from bottleneck-earbud/wheatear-tarn-knowe (https://github.com/bottleneck-earbud/wheatear-tarn-knowe),
+used under the MIT License below.
+
+The edits by line number in miner404/patch.py and their request text in miner404/prompts.py, with the schedule for them in
+miner404/pipeline.py, come from bottleneck-earbud/sanderling-tarn-wick
+(https://github.com/bottleneck-earbud/sanderling-tarn-wick), used under the MIT License below.
+
+miner404/patch.py and the SEARCH/REPLACE edit request text in miner404/prompts.py come from a project
+released under the MIT License below.
+
+The code in miner404b/ is derived from bottleneck-earbud/greywing-oxburn (https://github.com/bottleneck-earbud/greywing-oxburn),
+used under the MIT License below.
+
+Some wording in miner404b/prompts.py and the size rule for whole rewrites in miner404b/pipeline.py come from
+admiral223/Corvette-r13-v2 (https://github.com/admiral223/Corvette-r13-v2); the switch that leaves the helper library out
+for soft or natural objects comes from bujhmml/forge3d-r13d-1 (https://github.com/bujhmml/forge3d-r13d-1); the magnified
+photo details come from bottleneck-earbud/sedgewarbler-tarn-wick
+(https://github.com/bottleneck-earbud/sedgewarbler-tarn-wick). All are used under the MIT License below.
+
+miner404b/patch.py and the SEARCH/REPLACE edit request text in miner404b/prompts.py come from a project
+released under the MIT License below.
+
+MIT License
+
+Copyright (c) 2026 The authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
